@@ -46,7 +46,7 @@ input[aria-invalid=true] { border-color: var(--error); }
   border-radius: 18px;
   border: 1px solid var(--border);
   background: #fff;
-  box-shadow: 0 15px 45px #14346a10;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 8%);
 }
 .login-card h1 { font-size: 1.85rem; }
 .login-card form { margin-top: 1.45rem; }
@@ -93,7 +93,7 @@ tbody tr:hover { background: #fbfcff; }
 .profile dt { color: var(--muted); }
 .profile dd { margin: 0; overflow-wrap: anywhere; }
 
-dialog { width: min(460px, 95vw); max-width: 95vw; max-height: 88dvh; padding: 1.25rem; border: 1px solid var(--border); border-radius: 14px; color: inherit; box-shadow: 0 18px 75px #15233942; }
+dialog { width: min(460px, 95vw); max-width: 95vw; max-height: 88dvh; padding: 1.25rem; border: 1px solid var(--border); border-radius: 14px; color: inherit; box-shadow: 0 16px 48px rgb(0 0 0 / 22%); }
 dialog::backdrop { background: #1b294a70; }
 .dialog-heading, .dialog-actions { display: flex; gap: .65rem; align-items: center; }
 .dialog-heading { justify-content: space-between; margin-bottom: 1rem; }
@@ -105,7 +105,7 @@ legend { font-weight: 650; font-size: .9rem; }
 .toggle { display: flex; gap: .45rem; align-items: flex-start; font-size: .86rem; line-height: 1.5; }
 .toggle input { margin: .22rem .25rem 0 0; accent-color: var(--primary); }
 .toggle-description { display: block; color: var(--muted); }
-.toast { position: fixed; z-index: 2; bottom: 1rem; right: 1rem; width: max-content; max-width: min(26rem, calc(100% - 2rem)); margin: 0; padding: .85rem 1rem; border-radius: 10px; background: #8a1c35; color: white; box-shadow: 0 6px 19px #18274734; font-weight: 550; }
+.toast { position: fixed; z-index: 2; bottom: 1rem; right: 1rem; width: max-content; max-width: min(26rem, calc(100% - 2rem)); margin: 0; padding: .85rem 1rem; border-radius: 10px; background: #8a1c35; color: white; box-shadow: 0 6px 16px rgb(0 0 0 / 18%); font-weight: 550; }
 .toast.success { background: #05634e; }
 
 @media (width < 768px) {
